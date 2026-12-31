@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/pransh6778-ai/LeetCode-SOLS/tree/master/0836-rectangle-overlap) |
 | [0883-projection-area-of-3d-shapes](https://github.com/pransh6778-ai/LeetCode-SOLS/tree/master/0883-projection-area-of-3d-shapes) |
 | [0892-surface-area-of-3d-shapes](https://github.com/pransh6778-ai/LeetCode-SOLS/tree/master/0892-surface-area-of-3d-shapes) |
+| [0908-smallest-range-i](https://github.com/pransh6778-ai/LeetCode-SOLS/tree/master/0908-smallest-range-i) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/pransh6778-ai/LeetCode-SOLS/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1492-the-kth-factor-of-n](https://github.com/pransh6778-ai/LeetCode-SOLS/tree/master/1492-the-kth-factor-of-n) |
 | [1512-number-of-good-pairs](https://github.com/pransh6778-ai/LeetCode-SOLS/tree/master/1512-number-of-good-pairs) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0883-projection-area-of-3d-shapes](https://github.com/pransh6778-ai/LeetCode-SOLS/tree/master/0883-projection-area-of-3d-shapes) |
 | [0892-surface-area-of-3d-shapes](https://github.com/pransh6778-ai/LeetCode-SOLS/tree/master/0892-surface-area-of-3d-shapes) |
 | [0905-sort-array-by-parity](https://github.com/pransh6778-ai/LeetCode-SOLS/tree/master/0905-sort-array-by-parity) |
+| [0908-smallest-range-i](https://github.com/pransh6778-ai/LeetCode-SOLS/tree/master/0908-smallest-range-i) |
 | [0942-di-string-match](https://github.com/pransh6778-ai/LeetCode-SOLS/tree/master/0942-di-string-match) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/pransh6778-ai/LeetCode-SOLS/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/pransh6778-ai/LeetCode-SOLS/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
